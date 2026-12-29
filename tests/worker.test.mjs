@@ -270,7 +270,7 @@ test('MCP stdio end-to-end: initialize, tools/list, prompts/list, cua_worker_sta
       capabilities: {},
       clientInfo: { name: 'worker-test', version: '1.0' },
     });
-    assert.equal(init.result.serverInfo.name, 'cua-worker-mcp');
+    assert.equal(init.result.serverInfo.name, 'relay-cua');
     assert.ok(init.result.capabilities.prompts);
 
     const list = await rpc('tools/list');
