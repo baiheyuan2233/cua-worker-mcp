@@ -1,0 +1,41 @@
+{
+  "name": "cua-worker-mcp",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Windows Computer Use Worker MCP server with built-in cloud VLM sub-agent loop and native Windows human-in-the-loop pause/resume dialog (zero npm dependencies).",
+  "author": "baiheyuan2233",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baiheyuan2233/cua-worker-mcp.git"
+  },
+  "homepage": "https://github.com/baiheyuan2233/cua-worker-mcp#readme",
+  "keywords": [
+    "mcp",
+    "computer-use",
+    "windows",
+    "automation",
+    "uia",
+    "deepseek",
+    "vlm",
+    "desktop-agent"
+  ],
+  "type": "module",
+  "main": "src/cua-client.mjs",
+  "bin": {
+    "cua-worker-mcp": "src/mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node src/mcp-server.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:mcp": "node scripts/mcp-smoke.mjs",
+    "test": "node --test tests/worker.test.mjs tests/v04.test.mjs",
+    "test:v03": "node --test tests/worker.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32"
+  ],
+  "license": "MIT"
+}

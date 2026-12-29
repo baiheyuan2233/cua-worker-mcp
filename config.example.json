@@ -1,0 +1,15 @@
+{
+  "apiProtocol": "deepseek_responses",
+  "baseUrl": "https://api.deepseek.com/v1",
+  "apiKey": "",
+  "model": "deepseek-flash",
+  "fallbackModel": "deepseek-flash",
+  "timeoutMs": 45000,
+  "effort": "none",
+  "escalateEffort": "low",
+  "keepTokens": 18000,
+  "pruneHighWater": 6,
+  "keepRecentImages": 1,
+  "showPress": true,
+  "jpegQuality": 85
+}
